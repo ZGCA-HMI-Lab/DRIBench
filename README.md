@@ -34,20 +34,6 @@ To train on demonstrations, start with [DRIData](#dataset-and-data-collection). 
 
 [![Figure 4. All 30 tasks in Easy and Hard scenes, grouped by interaction category.](.github/figures/All_task.png)](.github/figures/All_task.png)
 
-### Observation and action space
-
-The default south-side dataset uses three RGB streams and a natural-language instruction. Image dimensions below are width × height.
-
-| Input or target | Raw field | Shape |
-| --- | --- | --- |
-| Head RGB | `observation/south_head_camera/rgb` | 640 × 480 |
-| Left wrist RGB | `observation/south_fl_wrist_camera/rgb` | 320 × 240 |
-| Right wrist RGB | `observation/south_fr_wrist_camera/rgb` | 320 × 240 |
-| Measured joint state | `joint_state/south_robot` | 14 values |
-| Absolute joint targets | `joint_action/south_robot` | 14 values |
-
-Both joint vectors use the order **left arm (6), left gripper (1), right arm (6), right gripper (1)**. The default converter pairs the observation at frame `t` with the joint target at `t + 1`.
-
 ## Installation
 
 Run commands from the repository root on Linux. Use a dedicated Conda environment with a CUDA toolkit compatible with PyTorch, Vulkan rendering, Git, a C++ compiler, unzip, FFmpeg and tmux for multi-GPU evaluation. The installer patches the installed SAPIEN and mplib packages and builds cuRobo v0.7.8.
