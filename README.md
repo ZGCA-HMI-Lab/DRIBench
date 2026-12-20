@@ -220,7 +220,17 @@ Copy [Your_Policy](policy/Your_Policy/) to `policy/MyPolicy/`. Set `policy_name:
 
 ## Citation
 
-When referencing DRIBench, include the repository URL and the commit or release tag used in your experiments. For experiments using the demonstrations, also cite [DRIData](https://huggingface.co/datasets/CapyPig/DRIData).
+If you use DRIBench in your research, please cite our paper. The arXiv identifier is pending.
+
+```bibtex
+@misc{zhang2026dribench,
+  title         = {{DRIBench}: A Benchmark for Distributed Robot Interaction in Manipulation},
+  author        = {Zhang, Xinheng and Xu, Pengxin and Guo, Xinyu and Xiong, Haoyu and Xu, Liang and Chen, Xingyu},
+  year          = {2026},
+  eprint        = {XXXX.XXXXX},
+  archivePrefix = {arXiv}
+}
+```
 
 ## Acknowledgements
 
