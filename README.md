@@ -102,14 +102,6 @@ The final command converts every episode under `data/` to `data_lerobot/dribench
 
 Pass the exact policy ID to `--policy`. Each deployment file specifies the model environment, inference settings and paths to external weights. Use separate environments for simulation and model inference.
 
-| Method | Policy ID and source | Evaluation configuration |
-| --- | --- | --- |
-| OpenVLA-OFT | [`openvla-oft`](policy/openvla-oft/) | [Merged checkpoint](policy/openvla-oft/deploy_policy.yml) |
-| π0.5 | [`pi05`](policy/pi05/) | [OpenPI checkpoint](policy/pi05/deploy_policy.yml) |
-| FastWAM | [`Fastwam`](policy/Fastwam/) | [Weights and dataset statistics](policy/Fastwam/deploy_policy.yml) |
-| OpenWAM | [`OpenWAM`](policy/OpenWAM/) | [Training run directory](policy/OpenWAM/deploy_policy.yml) |
-| Fast-RUA | [`FastRUA`](policy/FastRUA/) | [Agent and perception services](policy/FastRUA/deploy_policy.yml) |
-
 <details>
 <summary>OpenVLA-OFT · fine-tune and merge</summary>
 
