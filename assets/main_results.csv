@@ -1,0 +1,7 @@
+﻿Method,Embodied pretraining,Overall Easy (%),Overall Hard (%),Overall Avg (%),Independent Easy (%),Independent Hard (%),Independent Avg (%),Sequential Easy (%),Sequential Hard (%),Sequential Avg (%),Collaborative Easy (%),Collaborative Hard (%),Collaborative Avg (%)
+OpenVLA-OFT,Yes,20.89,12.22,16.56,45.33,25.67,35.50,7.33,1.00,4.17,10.00,10.00,10.00
+π0.5 (base),Yes,64.56,50.11,57.33,81.33,70.00,75.67,62.67,50.67,56.67,49.67,29.67,39.67
+π0.5 (PaliGemma),No,19.89,16.33,18.11,33.67,26.00,29.83,16.00,13.33,14.67,10.00,9.67,9.83
+FastWAM,No,53.33,5.22,29.28,66.00,5.67,35.83,61.00,0.00,30.50,33.00,10.00,21.50
+OpenWAM-Alpha,Yes,32.33,15.22,23.78,63.00,28.33,45.67,19.33,6.33,12.83,14.67,11.00,12.83
+OpenWAM (Wan),No,47.44,6.22,26.83,72.67,8.67,40.67,41.33,0.00,20.67,28.33,10.00,19.17

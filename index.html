@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DRIBench | Distributed Robot Interaction in Manipulation</title>
+<meta name="description" content="Explore 30 two-robot manipulation tasks, 3,000 expert demonstrations and six policy evaluations in DRIBench.">
+<link rel="stylesheet" href="style.css">
+<script defer src="assets/data.js"></script>
+<script defer src="app.js"></script>
+<body id="overview">
+
+<header><div class="wrap">
+ <a class="brand" href="#overview"><img src="assets/logo-HMILab.png" alt="HMI Lab">DRIBench</a>
+ <nav><a href="#overview">Overview</a><a href="#video">Video</a><a href="#tasks">Tasks</a><a href="#dataset">Dataset</a><a href="#results">Results</a></nav>
+ <a class="cite" href="#citation">❝ &nbsp; Cite</a>
+</div></header>
+<main>
+<div class="intro"><div class="wrap">
+ <h1>DRIBench</h1>
+ <h2>A Benchmark for Distributed Robot Interaction in Manipulation</h2>
+ <div class="authors">
+ <span>Xinheng Zhang<sup>1,2</sup></span> <span>Pengxin Xu<sup>4,3</sup></span>
+ <span>Xinyu Guo<sup>5,3</sup></span> <span>Haoyu Xiong<sup>5,3</sup></span> 
+ <span>Liang Xu<sup>3,6,✉</sup></span> <span>Xingyu Chen<sup>3,6,✉</sup></span>
+ </div>
+ 
+ <details class="institutions"><summary>Author affiliations</summary><div class="affiliations">
+ <sup>1</sup>School of Information Science and Electronic Engineering, Zhejiang University<br>
+ <span><sup>2</sup>Polytechnic Institute, Zhejiang University</span> <span><sup>3</sup>Zhongguancun Academy</span><br>
+ <span><sup>4</sup>Harbin Institute of Technology</span> <span><sup>5</sup>Institute of Automation, Chinese Academy of Sciences</span><br>
+ <sup>6</sup>Zhongguancun Institute of Artificial Intelligence
+ </div>
+ <small>✉ Corresponding authors</small></details>
+ <div class="actions">
+ <a href="assets/main.pdf" target="_blank"><svg viewBox="0 0 24 24"><path d="M14 3H5v18h14V8l-5-5v5h5M9 12h6m-6 4h6"/></svg>Paper</a>
+ <a role="link" aria-disabled="true" title="Code coming soon"><svg viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>Code</a>
+ <a href="https://huggingface.co/datasets/CapyPig/DRIData" target="_blank" rel="noopener" title="DRIData on Hugging Face"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13a8 3 0 0 0 16 0v-13M4 12a8 3 0 0 0 16 0"/></svg>Dataset</a>
+ <a href="#video"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8v8l6-4z"/></svg>Video</a>
+ <a href="#results"><svg viewBox="0 0 24 24"><path d="M4 4v16h17M9 15v-4m5 4V5m5 10V9"/></svg>Results</a>
+ </div>
+</div></div>
+<div class="wrap">
+<figure id="fig1">
+ <a href="assets/Teaser.png" target="_blank" title="Open full-size figure"><img src="assets/Teaser.png" width="2398" height="1148" alt="DRIBench objects, two-robot setup and three interaction categories" loading="eager"></a>
+ </figure>
+<section id="video" aria-label="Video">
+<video poster="assets/DRIBench-v16-cover.jpg" controls playsinline preload="metadata" src="assets/DRIBench-v16.mp4"><a href="assets/DRIBench-v16.mp4">Download video</a></video>
+</section>
+<section id="tasks">
+<h2>Two robots, one workspace</h2>
+<ul class="points">
+  <li>The <strong>expert robot</strong> follows a fixed controller.</li>
+  <li>The <strong>policy robot</strong> decides how and when to act.</li>
+  <li><strong>Three interaction types</strong> — independent, sequential and collaborative.</li>
+</ul>
+<figure id="fig3">
+ <a href="assets/Representative_task.png" target="_blank" title="Open full-size figure"><img src="assets/Representative_task.png" width="2130" height="866" alt="Seven stages of Lift Pot, Table Setting and Hanging Mug" loading="lazy"></a>
+ </figure>
+<details><summary>Environment and evaluation framework</summary><figure id="fig2">
+ <a href="assets/Environment_evaluation_framework.png" target="_blank" title="Open full-size figure"><img src="assets/Environment_evaluation_framework.png" width="2397" height="1118" alt="Environment setup, expert construction and interaction control loop" loading="lazy"></a>
+ </figure></details></section>
+<section id="dataset"><h2>DRIData</h2>
+<ul class="points">
+  <li><strong>30 tasks</strong> across three interaction types</li>
+  <li><strong>50 Easy</strong> and <strong>50 Hard</strong> demonstrations per task</li>
+  <li><strong>3,000 expert demonstrations</strong> totaling <strong>920,872 frames</strong></li>
+</ul>
+<figure id="fig4">
+ <a href="assets/All_task.png" target="_blank" title="Open full-size figure"><img src="assets/All_task.png" width="2400" height="1350" alt="All 30 tasks in Easy and Hard settings" loading="lazy"></a>
+ </figure><div class="scroll"><table><caption>Trajectory statistics across Easy and Hard scenes</caption><thead><tr><th>Interaction</th><th>Tasks</th><th>Easy demos</th><th>Hard demos</th><th>Mean frames</th><th>Total frames</th></tr></thead><tbody>
+  <tr><td>Independent</td><td>10</td><td>500</td><td>500</td><td>154.73</td><td>154,730</td></tr>
+  <tr><td>Sequential</td><td>10</td><td>500</td><td>500</td><td>314.51</td><td>314,511</td></tr>
+  <tr><td>Collaborative</td><td>10</td><td>500</td><td>500</td><td>451.63</td><td>451,631</td></tr>
+<tr><td>Total</td><td>30</td><td>1,500</td><td>1,500</td><td>306.96</td><td>920,872</td></tr></tbody></table></div>
+</section>
+<section id="results"><h2>Easy2Hard Evaluation</h2>
+  <ul class="points">
+    <li>Each policy trains on <strong>1,500 Easy demonstrations</strong>.</li>
+    <li>We test the <strong>same checkpoint</strong> on Easy and Hard scenes.</li>
+    <li><strong>π<sub>0.5</sub> (base)</strong> leads with <strong>57.33%</strong> average success.</li>
+  </ul>
+  <div class="controls"><select aria-label="Metric group"><option>Task success</option><option>Interaction diagnostics</option></select>
+  <select aria-label="Scene setting"><option>Easy</option><option>Hard</option><option selected>Average</option></select>
+  <a download id="csv">Download CSV ↓</a></div>
+  <div class="scroll"><table id="scores"></table></div><ul class="points" id="note" hidden></ul>
+<details><summary>Success and failure cases</summary><figure id="fig5">
+ <a href="assets/Failure_cases.png" target="_blank" title="Open full-size figure"><img src="assets/Failure_cases.png" width="2078" height="2554" alt="Successful executions and failure cases for Click Bell, Put Phone and Scan Box" loading="lazy"></a>
+ </figure></details>
+</section>
+<section id="citation"><div class="controls"><h2>Citation</h2><button class="btn" id="copy">Copy BibTeX</button></div>
+ <pre>@misc{zhang2026dribench,
+  title = {{DRIBench}: A Benchmark for Distributed Robot Interaction in Manipulation},
+  author = {Zhang, Xinheng and Xu, Pengxin and Guo, Xinyu and Xiong, Haoyu and Xu, Liang and Chen, Xingyu},
+  year = {2026},
+  note = {Preprint}
+}</pre></section>
+ <footer><img src="assets/logo-ZGCA.png" alt="Zhongguancun Academy"><img src="assets/logo-HMILab.png" alt="HMI Lab">DRIBench · December 2026 <a href="#overview">Back to top ↑</a></footer>
+</div></main>
+
+</body></html>
