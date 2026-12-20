@@ -2,7 +2,7 @@
 
 # DRIBench: A Benchmark for Distributed Robot Interaction in Manipulation
 
-[Benchmark](#benchmark) · [DRIData](https://huggingface.co/datasets/CapyPig/DRIData) · [Simulation assets](https://huggingface.co/datasets/CapyPig/DRIBench)
+[📄 **Paper**](https://zgca-hmi-lab.github.io/DRIBench/assets/main.pdf) &nbsp; · &nbsp; [💻 **Code**](https://github.com/ZGCA-HMI-Lab/DRIBench) &nbsp; · &nbsp; [🤗 **Hugging Face**](https://huggingface.co/datasets/CapyPig/DRIData)
 
 </div>
 
