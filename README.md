@@ -10,11 +10,11 @@
 
 ## Overview
 
-When should a robot act, wait, or hold an object steady for its partner? DRIBench evaluates these decisions across **30 tasks** in a shared tabletop environment. A policy controls the south robot while the simulator controls the north robot. Each robot has two arms.
+Many real-world scenarios involve multiple robots operating in a shared workspace. Most manipulation benchmarks focus on single-robot tasks, while multi-robot benchmarks tend to use centralized task allocation or motion planning. When robots control their own actions, each robot uses its own observations to infer what its partner has done and how far the task has progressed, then decide what to do and when to act. Existing benchmarks offer limited support for systematic, reproducible evaluation of this distributed interaction capability.
 
-In [Open Laptop](envs/task/open_laptop.py), the south robot waits for the north robot to flip a switch before opening the lid. In [Scan Box](envs/task/scan_box.py), it picks up a tea box, holds it where its partner can scan it, then places it on a plate. Both tasks require visual control, but the partner's role changes when the policy should move.
+We introduce **DRIBench**, a simulation benchmark that uses two-robot tasks as a controlled setting for comparing and diagnosing the interaction capabilities of individual policies. We validate scenes with two experts, then replace one expert with the policy under test and retain the same expert controller on the expert robot across comparisons. The benchmark covers 30 independent, sequential, and collaborative tasks under Easy and Hard settings, with metrics for task success rates, on-time starts, and interaction failures. The accompanying **DRIData** provides 3,000 demonstrations with 920,872 frames.
 
-To train on demonstrations, start with [DRIData](#dataset-and-data-collection). To evaluate a policy, [install the simulator](#installation) and download the assets. The repository includes five policy integrations. Supply your own model weights.
+Under Easy2Hard, we train six policy configurations on the 1,500 Easy demonstrations and evaluate the same checkpoints on Easy and Hard scenes. The results show how task success and interaction diagnostics characterize target selection, action timing, and coordination with the expert partner. Our benchmark provides a unified platform for learning and systematically evaluating distributed robot interaction capabilities.
 
 ## Benchmark
 
