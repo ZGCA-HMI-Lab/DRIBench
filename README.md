@@ -218,55 +218,6 @@ Copy [Your_Policy](policy/Your_Policy/) to `policy/MyPolicy/`. Set `policy_name:
 
 [![Figure 5. Success and failure sequences for Click Bell, Put Phone and Scan Box.](.github/figures/Failure_cases.png)](.github/figures/Failure_cases.png)
 
-*Each panel compares one successful rollout with two failures. Red boxes highlight where the executions diverge. The policies shown were trained on 1,500 Easy demonstrations.*
-
-The evaluator reports **success rate = successful episodes / recorded policy episodes**. Compare methods separately on Easy and Hard using the same episode budget, instruction split and seed policy. For a category score, sum successes across its ten tasks and divide by their total recorded episodes.
-
-| Output under `eval_result/` | Contents |
-| --- | --- |
-| `summary.json` | Overall success rate, requested and completed episodes, and run status |
-| `summary.csv` | Per-task counts and rates for each setting |
-| `episodes.csv` | Seeds, outcomes, failure reasons and interaction metrics |
-
-The reports also track interference on independent tasks, early and late starts on sequential tasks, and interaction failures on collaborative tasks. Check measurement coverage when interpreting these metrics. See [Tables 3 and 4 in the paper](https://zgca-hmi-lab.github.io/DRIBench/assets/main.pdf) for Easy2Hard success rates and behavioral diagnostics.
-
-<details>
-<summary>Compute category scores from a complete two-setting run</summary>
-
-Replace the path below with the top-level summary from your run. The script checks that all 60 task and setting pairs have the same episode count before printing percentages.
-
-```bash
-python - path/to/summary.json <<'PYTHON'
-import json, sys
-from pathlib import Path
-
-report = json.loads(Path(sys.argv[1]).read_text())
-groups = {g: Path(f"envs/task/{g}_task.txt").read_text().split()
-          for g in ("independent", "sequential", "collaborative")}
-rows = {(r["setting"], r["task"]): r for r in report["results"]}
-tasks = sum(groups.values(), [])
-settings = ("demo_easy", "demo_hard")
-expected = {(s, t) for s in settings for t in tasks}
-if (report["status"] != "complete" or set(rows) != expected
-        or len(report["results"]) != len(expected)
-        or report["episodes_completed"] != report["episodes_total"]
-        or len({r["episodes_completed"] for r in rows.values()}) != 1):
-    raise SystemExit("Expected a complete, balanced two-setting run.")
-
-print("Setting", *groups, "overall", "errors")
-for setting in settings:
-    def rate(names):
-        selected = [rows[setting, task] for task in names]
-        wins = sum(r["episodes_success"] for r in selected)
-        total = sum(r["episodes_completed"] for r in selected)
-        return f"{wins / total:.1%}"
-    errors = sum(rows[setting, task]["episodes_errors"] for task in tasks)
-    print(setting, *map(rate, groups.values()), rate(tasks), errors)
-PYTHON
-```
-
-</details>
-
 ## Citation
 
 When referencing DRIBench, include the repository URL and the commit or release tag used in your experiments. For experiments using the demonstrations, also cite [DRIData](https://huggingface.co/datasets/CapyPig/DRIData).
