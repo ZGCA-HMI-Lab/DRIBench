@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Work with the other robot to transfer the bottle: take it directly from the other robot and place it upright on the blue pad.",
+    "Coordinate with the other robot: receive the bottle directly from its grasp, then set it upright on the blue pad.",
+    "Take the bottle directly from the other robot and put it upright on the blue pad.",
+    "Work together with the other robot by taking the bottle directly from it and placing the bottle upright on the blue pad.",
+    "Receive the bottle directly from the other robot, then place it upright on the blue pad.",
+    "Collaborate with the other robot: take the bottle from its grasp and set it upright on the blue pad.",
+    "Accept the bottle directly from the other robot and place it upright on the blue pad.",
+    "Work with the other robot so that it hands you the bottle directly, then put the bottle upright on the blue pad.",
+    "Coordinate the bottle handover with the other robot: take the bottle directly from it, then set it upright on the blue pad.",
+    "Take the bottle while the other robot is holding it, then place it upright on the blue pad."
+  ],
+  "unseen": [
+    "Complete the bottle transfer together: receive the bottle directly from the other robot and set it upright on the blue pad.",
+    "Team up with the other robot to hand over the bottle, taking it directly from its grasp and placing it upright on the blue pad.",
+    "The other robot should hand you the bottle directly; take it and place it upright on the blue pad.",
+    "Arrange a direct handover with the other robot, then put the received bottle upright on the blue pad.",
+    "Grasp the bottle held by the other robot, take it over, and set it upright on the blue pad.",
+    "Receive the bottle through a direct handover from the other robot, then place it upright on the blue pad.",
+    "Let the other robot pass the bottle directly to you, then stand the bottle upright on the blue pad.",
+    "Take over holding the bottle directly from the other robot and place it upright on the blue pad.",
+    "Accept a direct bottle handover from the other robot and finish by setting the bottle upright on the blue pad.",
+    "Together with the other robot, transfer the bottle from its grasp to yours, then set the bottle upright on the blue pad."
+  ]
+}

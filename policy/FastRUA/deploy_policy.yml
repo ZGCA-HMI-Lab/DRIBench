@@ -1,0 +1,26 @@
+policy_name: FastRUA
+task_name: reorient_bottle
+task_config: demo_easy
+ckpt_setting: fast_rua
+seed: 0
+instruction_type: unseen
+test_num: 1
+eval_video_log: false
+policy_action_steps: 15
+north_control_mode: fixed
+eval_observation_cameras: [south_head_camera, south_fl_wrist_camera, south_fr_wrist_camera]
+harness:
+  api_base: http://127.0.0.1:48710/v1
+  api_key_file: ""
+  model: fast-rua-9b-sft
+  stream: false
+  reasoning_effort: ""
+  max_tokens: 1024
+  max_turns: 30
+  budget_s: 1800
+  request_timeout_s: 180
+  depth: false
+  sam3_url: http://127.0.0.1:18300
+eval_runtime:
+  backend: fast_rua
+  model_env: openwam

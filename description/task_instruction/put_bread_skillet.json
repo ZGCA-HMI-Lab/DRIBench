@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Wait for the other robot to turn on the switch, then pick up the bread and place it in the skillet.",
+    "Wait until the other robot turns on the switch, then lift the bread and put it in the skillet.",
+    "After the other robot turns on the switch, pick up the bread and place it in the skillet.",
+    "Once the other robot has turned on the switch, pick up the bread and put it into the skillet.",
+    "Wait for the other robot to activate the switch before picking up the bread and placing it in the skillet.",
+    "Let the other robot turn on the switch first, then pick up the bread and set it in the skillet.",
+    "Wait until the switch has been turned on by the other robot, then pick up the bread and put it in the skillet.",
+    "First wait for the other robot to turn on the switch, then lift the bread and place it into the skillet.",
+    "Pick up the bread and place it in the skillet after the other robot has turned on the switch.",
+    "Wait for the other robot to turn the switch on, then take the bread and place it in the skillet."
+  ],
+  "unseen": [
+    "Do not pick up the bread until the other robot turns on the switch; then place the bread in the skillet.",
+    "When the other robot has finished turning on the switch, lift the bread and set it down in the skillet.",
+    "Allow the other robot to turn on the switch before you pick up the bread and put it into the skillet.",
+    "Keep waiting until the other robot activates the switch, then pick up the bread and place it in the skillet.",
+    "The other robot should turn on the switch first; afterward, pick up the bread and place it in the skillet.",
+    "Only after the other robot turns on the switch should you pick up the bread and put it in the skillet.",
+    "Begin picking up the bread once the other robot has turned on the switch, then place the bread in the skillet.",
+    "Wait until the other robot has activated the switch before lifting the bread and setting it in the skillet.",
+    "With the switch turned on by the other robot, pick up the bread and transfer it into the skillet.",
+    "Hold off on picking up the bread until the other robot turns on the switch, then put the bread in the skillet."
+  ]
+}

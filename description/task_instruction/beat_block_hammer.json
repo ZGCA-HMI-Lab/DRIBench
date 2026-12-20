@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Wait for the other robot to ring the bell, then pick up the hammer and strike the block.",
+    "Wait until the other robot rings the bell, then lift the hammer and hit the block.",
+    "After the other robot rings the bell, pick up the hammer and strike the block.",
+    "Once the other robot has rung the bell, pick up the hammer and use it to hit the block.",
+    "Let the other robot ring the bell first, then pick up the hammer and strike the block.",
+    "Wait for the other robot to press the bell's button before picking up the hammer and hitting the block.",
+    "First wait for the other robot to ring the bell, then grasp and lift the hammer to strike the block.",
+    "Pick up the hammer and hit the block after the other robot has rung the bell.",
+    "Wait until the bell has been rung by the other robot, then pick up the hammer and strike the block.",
+    "Wait for the other robot to press the button on the bell, then lift the hammer and use it to strike the block."
+  ],
+  "unseen": [
+    "Do not pick up the hammer until the other robot rings the bell; then use the hammer to hit the block.",
+    "When the other robot has finished ringing the bell, lift the hammer and strike the block with it.",
+    "Allow the other robot to ring the bell before you pick up the hammer and hit the block.",
+    "Only after the other robot rings the bell should you pick up the hammer and strike the block.",
+    "The other robot should ring the bell first; afterward, pick up the hammer and hit the block.",
+    "Hold off on picking up the hammer until the other robot rings the bell, then strike the block with the hammer.",
+    "Keep waiting until the other robot has pressed the bell's button, then pick up the hammer and strike the block.",
+    "With the bell already rung by the other robot, pick up the hammer and use it to strike the block.",
+    "Begin by waiting for the other robot to ring the bell, and then lift the hammer to hit the block.",
+    "Wait for the other robot to complete its bell press, then pick up the hammer and strike the block with it."
+  ]
+}

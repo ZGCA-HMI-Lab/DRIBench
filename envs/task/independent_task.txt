@@ -1,0 +1,10 @@
+click_alarmclock
+stamp_seal
+pick_bottle
+stack_blocks
+rotate_qrcode
+click_bell
+place_mouse_pad
+place_empty_cup
+lift_pot
+shake_bottle

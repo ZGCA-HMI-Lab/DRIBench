@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Wait for the other robot to ring the bell, then pick up the scanner and the tea box and scan the tea box.",
+    "Wait until the other robot rings the bell, then lift the scanner and the tea box and use the scanner to scan the tea box.",
+    "After the other robot rings the bell, pick up both the scanner and the tea box, then scan the tea box.",
+    "Once the other robot has rung the bell, pick up the tea box and the scanner and scan the tea box with the scanner.",
+    "Let the other robot ring the bell first, then lift the scanner and the tea box and scan the tea box.",
+    "Wait for the other robot to ring the bell before picking up the scanner and the tea box and scanning the tea box.",
+    "First wait for the other robot to ring the bell, then pick up the scanner and the tea box and use the scanner on the tea box.",
+    "Pick up the scanner and the tea box and scan the tea box after the other robot has rung the bell.",
+    "Wait until the bell has been rung by the other robot, then lift both the scanner and the tea box and scan the tea box.",
+    "Wait for the other robot to press the bell's button, then pick up the scanner and the tea box and scan the tea box."
+  ],
+  "unseen": [
+    "Hold off on picking up the scanner and the tea box until the other robot rings the bell, then lift both and scan the tea box.",
+    "When the other robot has finished ringing the bell, pick up the tea box and the scanner, then use the scanner to scan the tea box.",
+    "Allow the other robot to ring the bell before you lift the scanner and the tea box and scan the tea box.",
+    "Only after the other robot rings the bell should you pick up the scanner and the tea box and scan the tea box.",
+    "The other robot should ring the bell first; afterward, pick up the scanner and the tea box and scan the tea box with the scanner.",
+    "Wait for the other robot to finish its bell press, then lift the scanner and the tea box and scan the tea box.",
+    "Keep waiting until the other robot has rung the bell, then pick up both the tea box and the scanner and scan the tea box.",
+    "With the bell already rung by the other robot, lift the tea box and the scanner and scan the tea box using the scanner.",
+    "Begin by waiting for the other robot to ring the bell, then pick up the scanner and the tea box to scan the tea box.",
+    "Wait until the other robot completes ringing the bell, then pick up the tea box and the scanner and perform a scan of the tea box."
+  ]
+}

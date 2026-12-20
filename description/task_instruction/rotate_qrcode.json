@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Pick up the QR code sign, turn it so the QR code faces you, and place it back on the table.",
+    "Lift the QR code sign, rotate it until the QR code faces you, and put it back on the table.",
+    "Grasp the QR code sign, turn the QR code toward you, and set the sign down on the table.",
+    "Pick up the QR code sign and rotate it to face you before placing it back on the table.",
+    "Lift the QR code sign off the table, turn its QR code toward you, and set it back down.",
+    "Take hold of the QR code sign, lift it, and turn it so the QR code faces you, then place it on the table.",
+    "Pick up the QR code sign, rotate its QR code to face you, and put the sign down on the table.",
+    "Raise the QR code sign from the table, turn it toward you with the QR code visible, and place it back on the table.",
+    "Lift and turn the QR code sign so its QR code faces you, then set it down on the table.",
+    "Pick the QR code sign up from the table, turn the QR code to face you, and return the sign to the table."
+  ],
+  "unseen": [
+    "Reorient the QR code sign by lifting it, turning the QR code toward you, and setting the sign back on the table.",
+    "Make the QR code face you: pick up the sign, turn it, and put it back on the table.",
+    "After picking up the QR code sign, rotate it to present the QR code to you and set it down on the table.",
+    "Take the QR code sign off the table and turn it so you face the QR code, then place the sign back on the table.",
+    "Adjust the QR code sign to face you by picking it up and turning it, then return it to the table.",
+    "Lift the sign bearing the QR code, turn the code toward you, and put the sign back on the table.",
+    "Set the QR code sign back on the table after lifting it and rotating it so the QR code faces you.",
+    "Turn the QR code toward yourself by picking up the sign and rotating it, then lower it back onto the table.",
+    "Pick up and reorient the QR code sign with the QR code facing you, then place the sign on the table.",
+    "Bring the QR code into a position facing you by lifting and turning the sign, then set it back down on the table."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Wait for the other robot to place the cup on the plate, then pick up the tea box and place it beside the cup on the plate.",
+    "Wait until the other robot puts the cup on the plate, then lift the tea box and set it beside the cup on the same plate.",
+    "After the other robot places the cup on the plate, pick up the tea box and put it next to the cup on the plate.",
+    "Once the other robot has set the cup on the plate, pick up the tea box and place it alongside the cup on that plate.",
+    "Let the other robot place the cup on the plate first, then pick up the tea box and set it next to the cup on the plate.",
+    "Wait for the other robot to put the cup on the plate before picking up the tea box and placing it beside the cup on the same plate.",
+    "First wait for the other robot to set the cup on the plate, then lift the tea box and put it beside the cup on the plate.",
+    "Pick up the tea box and place it next to the cup on the plate after the other robot has placed the cup there.",
+    "Wait until the cup has been placed on the plate by the other robot, then pick up the tea box and set it beside the cup on the plate.",
+    "Wait for the other robot to place the cup on the plate, then lift the tea box and put it alongside the cup on the same plate."
+  ],
+  "unseen": [
+    "Do not pick up the tea box until the other robot places the cup on the plate; then set the tea box beside the cup on that plate.",
+    "When the other robot has finished putting the cup on the plate, lift the tea box and place it next to the cup on the plate.",
+    "Allow the other robot to set the cup on the plate before you pick up the tea box and put it beside the cup on the same plate.",
+    "Only after the other robot places the cup on the plate should you pick up the tea box and set it next to the cup on that plate.",
+    "The other robot should put the cup on the plate first; afterward, pick up the tea box and place it alongside the cup on the plate.",
+    "Hold off on picking up the tea box until the other robot sets the cup on the plate, then put the tea box beside the cup on the plate.",
+    "Keep waiting until the other robot has placed the cup on the plate, then lift the tea box and set it next to the cup on the same plate.",
+    "With the cup already placed on the plate by the other robot, pick up the tea box and place it beside the cup on that plate.",
+    "Begin by waiting for the other robot to place the cup on the plate, then pick up the tea box and put it alongside the cup on the plate.",
+    "Wait for the other robot to finish placing the cup on the plate, then lift the tea box and place it on the same plate beside the cup."
+  ]
+}

@@ -1,0 +1,9 @@
+# Data-only dependencies for the existing Conda dribench environment.
+# Install LeRobot separately with --no-deps (see README.md).
+# Keep the environment's existing torch, torchvision, numpy, OpenCV, h5py and av.
+datasets==3.6.0
+pyarrow==19.0.1
+draccus==0.10.0
+einops==0.8.1
+jsonlines==4.0.0
+huggingface-hub==0.36.0

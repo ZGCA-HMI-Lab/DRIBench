@@ -1,0 +1,34 @@
+policy_name: openvla-oft
+task_name: null
+task_config: demo_easy
+ckpt_setting: south_oft
+seed: 0
+instruction_type: unseen
+test_num: 1
+eval_video_log: true
+eval_defer_render: true
+eval_cache_contacts: true
+eval_observation_cameras: [south_head_camera, south_fl_wrist_camera, south_fr_wrist_camera]
+# Supply a merged south checkpoint with --set checkpoint_path=/absolute/path.
+checkpoint_path: null
+use_l1_regression: true
+use_diffusion: false
+use_film: true
+use_proprio: true
+load_in_8bit: false
+load_in_4bit: false
+center_crop: true
+num_images_in_input: 3
+unnorm_key: aloha_robotwin_south_all
+num_open_loop_steps: 8
+lora_rank: 32
+rpc_timeout: 180
+policy_action_steps: 15
+north_control_mode: fixed
+eval_runtime:
+  model_env: dribench_oft
+  python_paths: [policy/openvla-oft]
+  env:
+    OPENVLA_ROBOT_PLATFORM: ALOHA
+    TOKENIZERS_PARALLELISM: 'false'
+    TF_FORCE_GPU_ALLOW_GROWTH: 'true'

@@ -1,0 +1,42 @@
+# Keep the complete Alpha 80D model; supervise the first 14 joint slots only.
+defaults:
+  - train_south
+  - _self_
+model:
+  architecture:
+    action_dim: 80
+    state_dim: 80
+    mot_checkpoint_mixed_attn: false
+  video_backbone:
+    model_path: null  # self-contained Alpha components/tokenizer; no Wan fallback
+training:
+  # Match FastWAM with the upstream training loop and launcher.
+  batch_size: 8
+  gradient_accumulation_steps: 1
+  num_epochs: 5
+  max_steps: null
+  dataset_num_workers: 16
+  zero_stage: 1
+  mixed_precision: bf16
+  initialize_model_on_cpu: false
+  offload_optimizer_device: none
+  use_gradient_checkpointing: false
+  use_gradient_checkpointing_offload: false
+  learning_rate: 1.0e-5
+  action_lr: 1.0e-5
+  deepspeed_config_file: configs/deepspeed/zero1_fastwam.json
+  step_scheduler_with_optimizer: false
+  use_wrapped_forward: true
+  compile_vae: true
+  deterministic_kernels: false
+  log_every: 10
+  finetune_ckpt_path: ${oc.env:OPENWAM_PRETRAINED}
+  finetune_strategy: alpha_joint_masked
+  inherit_checkpoint_model: true
+  output_path: outputs/south_alpha_80d_masked
+project:
+  name: openwam_alpha_south
+dataloader:
+  unify_action: true
+  unify_action_map: ["0-13"]
+  text_embedding_cache_dir: ${oc.env:OPENWAM_TEXT_CACHE}

@@ -1,0 +1,10 @@
+# @package _global_
+defaults:
+  - train_south_wan_14d_aligned
+  - _self_
+
+training:
+  learning_rate: 1.0e-4
+  action_lr: 1.0e-4
+  output_path: outputs/south_wan_14d_8gpu_bs8_zero1_wan_action_init
+  action_backbone_init_path: ${oc.env:OPENWAM_ACTION_BACKBONE_INIT}

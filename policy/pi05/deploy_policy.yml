@@ -1,0 +1,30 @@
+policy_name: pi05
+task_name: null
+task_config: demo_easy
+ckpt_setting: south_all_8gpu_18000
+seed: 0
+instruction_type: unseen
+test_num: 1
+eval_video_log: true
+eval_defer_render: true
+eval_cache_contacts: true
+eval_observation_cameras: [south_head_camera, south_fl_wrist_camera, south_fr_wrist_camera]
+train_config_name: pi05_aloha_full_base
+model_name: south_all_8gpu
+checkpoint_id: 18000
+# Replan after 8 of the 50 predicted actions.
+pi0_step: 8
+rpc_timeout: 180
+policy_action_steps: 15
+north_control_mode: fixed
+eval_runtime:
+  model_env: dribench_pi
+  python_paths:
+    - policy/pi05/src
+    - policy/pi05/packages/openpi-client/src
+  unset_env: [JAX_PLATFORMS]
+  env:
+    OPENPI_OFFLINE: '1'
+    HF_HUB_OFFLINE: '1'
+    HF_DATASETS_OFFLINE: '1'
+    TOKENIZERS_PARALLELISM: 'false'

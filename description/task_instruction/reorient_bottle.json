@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Work with the other robot to reorient the bottle: take it directly from the other robot, turn it upside down, then turn it upright and place it on the table.",
+    "Coordinate with the other robot: receive the bottle directly from its grasp, turn it upside down, then return it upright and set it on the table.",
+    "Take the bottle directly from the other robot, turn it upside down, then turn it upright and put it on the table.",
+    "Work together with the other robot by taking the bottle directly from it, turning it upside down, and then restoring it upright before placing it on the table.",
+    "Receive the bottle directly from the other robot, invert it, then turn it upright and place it on the table.",
+    "Collaborate with the other robot: take the bottle from its grasp, turn it upside down, then restore it upright and set it on the table.",
+    "Accept the bottle directly from the other robot, rotate it upside down, then rotate it upright and put it on the table.",
+    "Work with the other robot so that it hands you the bottle directly, then turn the bottle upside down, return it upright, and place it on the table.",
+    "Coordinate the bottle task with the other robot: take the bottle directly from it, invert it, then restore it upright and set it on the table.",
+    "Take the bottle while the other robot is holding it, turn it upside down, then turn it upright and place it on the table."
+  ],
+  "unseen": [
+    "Complete the bottle task together: receive the bottle directly from the other robot, flip it upside down, then turn it upright and set it on the table.",
+    "Team up with the other robot to hand over the bottle, taking it directly from its grasp and turning it upside down before restoring it upright and placing it on the table.",
+    "The other robot should hand you the bottle directly; take it, turn it upside down, then return it upright and put it on the table.",
+    "Arrange a direct handover with the other robot, then invert the received bottle, restore it upright, and place it on the table.",
+    "Grasp the bottle held by the other robot and take it over, turn it upside down, then rotate it upright and set it on the table.",
+    "Receive the bottle through a direct handover from the other robot, turn it upside down, then place it on the table after turning it upright again.",
+    "Let the other robot pass the bottle directly to you, then invert the bottle, return it upright, and put it on the table.",
+    "Take over holding the bottle directly from the other robot, flip it upside down, then restore its upright orientation and set it on the table.",
+    "Accept a direct bottle handover from the other robot, turn the bottle upside down, and finish by turning it upright and placing it on the table.",
+    "Together with the other robot, transfer the bottle from its grasp to yours, then turn it upside down and back upright before setting it on the table."
+  ]
+}

@@ -1,0 +1,16 @@
+type: robotwin_south
+dataset_dir: ${oc.env:OPENWAM_DATASET}
+normalization_stats_path: ${oc.env:OPENWAM_STATS}
+action_mode: joint
+unify_action: false
+normalize_mode: min-max
+num_frames: 33
+video_stride: 4
+decoder_threads: 1
+window_stride: 1
+val_fraction: 0.1
+height: 384
+width: 320
+multiview: true
+camera_layout: [observation.images.cam_high, observation.images.cam_left_wrist, observation.images.cam_right_wrist]
+target_camera: observation.images.cam_high

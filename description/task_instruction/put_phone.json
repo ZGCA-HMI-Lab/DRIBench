@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Wait for the other robot to press the button in the center of the top of the alarm clock, then pick up the phone and place it on the phone stand.",
+    "Wait until the other robot presses the alarm clock's top-center button, then lift the phone and put it on the phone stand.",
+    "After the other robot presses the button at the center of the alarm clock's top, pick up the phone and set it on the phone stand.",
+    "Once the other robot has pressed the central button on top of the alarm clock, pick up the phone and place it on the phone stand.",
+    "Let the other robot press the alarm clock's top-center button first, then pick up the phone and put it on the phone stand.",
+    "Wait for the other robot to push the button in the middle of the alarm clock's top before picking up the phone and placing it on the phone stand.",
+    "First wait for the other robot to press the button at the top center of the alarm clock, then lift the phone and set it on the phone stand.",
+    "Pick up the phone and place it on the phone stand after the other robot has pressed the central button on top of the alarm clock.",
+    "Wait until the alarm clock's top-center button has been pressed by the other robot, then pick up the phone and put it on the phone stand.",
+    "Wait for the other robot to press the button in the center of the alarm clock's top surface, then lift the phone and place it on the phone stand."
+  ],
+  "unseen": [
+    "Hold off on picking up the phone until the other robot presses the button at the top center of the alarm clock, then set the phone on the phone stand.",
+    "When the other robot has finished pressing the alarm clock's top-center button, pick up the phone and place it on the phone stand.",
+    "Allow the other robot to press the central button on top of the alarm clock before you lift the phone and put it on the phone stand.",
+    "Only after the other robot presses the button in the middle of the alarm clock's top should you pick up the phone and place it on the phone stand.",
+    "The other robot should press the alarm clock's top-center button first; afterward, pick up the phone and set it on the phone stand.",
+    "Wait for the other robot to finish pressing the button at the center of the alarm clock's top, then pick up the phone and transfer it to the phone stand.",
+    "Keep waiting until the other robot has pressed the central button on the alarm clock's top surface, then lift the phone and put it on the phone stand.",
+    "With the alarm clock's top-center button already pressed by the other robot, pick up the phone and place it on the phone stand.",
+    "Begin picking up the phone once the other robot has pressed the button in the center of the top of the alarm clock, then place the phone on the phone stand.",
+    "Wait until the other robot completes its press of the alarm clock's top-center button, then lift the phone and set it down on the phone stand."
+  ]
+}

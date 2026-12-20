@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Wait for the other robot to ring the bell, then pick up the red block, pass it from one hand to the other, and place it on the blue plate.",
+    "After the other robot rings the bell, lift the red block, transfer it between your hands, and set it on the blue plate.",
+    "Wait until the other robot has rung the bell, then take the red block, hand it from one hand to the other, and put it on the blue plate.",
+    "Once the other robot rings the bell, pick up the red block with one hand, pass it to your other hand, and place it on the blue plate.",
+    "Let the other robot ring the bell first, then lift the red block, pass it between your hands, and put it on the blue plate.",
+    "Wait for the other robot to press the bell, then pick up the red block, transfer it to your other hand, and set it down on the blue plate.",
+    "After the other robot presses the bell, pick up the red block with one hand and pass it to the other before placing it on the blue plate.",
+    "Once the other robot has rung the bell, lift the red block with one hand, hand it to your other hand, and set it on the blue plate.",
+    "Wait until the other robot rings the bell before picking up the red block, passing it from one hand to the other, and placing it on the blue plate.",
+    "Let the other robot press the bell first. Then pick up the red block, transfer it between your hands, and place it on the blue plate."
+  ],
+  "unseen": [
+    "Begin after the other robot has rung the bell: lift the red block with one hand, receive it with your other hand, and lower it onto the blue plate.",
+    "The other robot should ring the bell first; afterward, take hold of the red block, pass it to your other hand, and leave it resting on the blue plate.",
+    "When the other robot finishes pressing the bell, raise the red block, move it from one hand into the other, and put it down on the blue plate.",
+    "Following the other robot's bell press, pick up the red block and hand it across to your other hand, then set it on the blue plate.",
+    "Hold off until the other robot rings the bell, then lift the red block, switch which hand is holding it, and place it on the blue plate.",
+    "Have the other robot ring the bell before you lift the red block, pass it from one of your hands to the other, and set it down on the blue plate.",
+    "As soon as the other robot has rung the bell, grasp and lift the red block, transfer it into your other hand, and lower it onto the blue plate.",
+    "After the bell is rung by the other robot, lift the red block and pass it between your hands before leaving it on the blue plate.",
+    "Do the block transfer after the other robot rings the bell: pick up the red block, hand it to your other hand, and put it on the blue plate.",
+    "With the other robot's bell press complete, take the red block off the table, pass it from hand to hand, and place it on the blue plate."
+  ]
+}

@@ -1,0 +1,25 @@
+defaults:
+  - train
+  - override dataloader: robotwin_south
+  - _self_
+model:
+  architecture:
+    action_dim: 14
+    state_dim: 14
+  video_backbone:
+    model_path: ${oc.env:OPENWAM_VIDEO_MODEL}
+training:
+  num_epochs: null
+  max_steps: 30000
+  batch_size: 1
+  gradient_accumulation_steps: 8
+  learning_rate: 1.0e-5
+  action_lr: 1.0e-4
+  dataset_num_workers: 2
+  initialize_model_on_cpu: true
+  offload_optimizer_device: cpu
+  use_gradient_checkpointing: true
+  save_full_states_for_resume: true
+  output_path: outputs/south_joint
+project:
+  name: openwam_south

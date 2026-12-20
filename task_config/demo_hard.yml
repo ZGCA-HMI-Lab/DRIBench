@@ -1,0 +1,59 @@
+# Visual domain randomization for the reviewed dual-robot tasks.
+# Keep collision geometry and camera poses identical to demo_easy.
+# Lighting/textures consume random draws: equal seeds can sample different actor poses.
+# Collect with the existing task logic; saved fixed trajectories are not automatically reused.
+render_freq: 0
+episode_num: 50
+use_seed: false
+save_freq: 15
+embodiment: [aloha-agilex-south, aloha-agilex-north, 0.0]
+north_start_delay_range_seconds: [0.0, 0.0]
+language_num: 1
+
+domain_randomization:
+  random_background: true
+  cluttered_table: false
+  clean_background_rate: 0.02
+  random_head_camera_dis: 0
+  random_table_height: 0
+  random_light: true
+  crazy_random_light_rate: 0
+
+camera:
+  head_camera_type: Large_D435
+  wrist_camera_type: D435
+  collect_head_camera: true
+  collect_wrist_camera: true
+
+static_camera_list:
+  - {name: head_camera, type: Large_D435, position: [1.65, -1.90, 1.72], forward: [-1.65, 1.90, -0.78], left: [-0.755, -0.656, 0.0]}
+  - {name: south_head_camera, type: D435, position: [0.0, -0.85, 1.5], forward: [0.0, 1.0, -0.3], left: [-1.0, 0.0, 0.0]}
+  - {name: north_head_camera, type: D435, position: [0.0, 0.85, 1.5], forward: [0.0, -1.0, -0.3], left: [1.0, 0.0, 0.0]}
+
+video_cameras:
+  head: head_camera
+  south_head: south_head_camera
+  south_fl_wrist: south_fl_wrist_camera
+  south_fr_wrist: south_fr_wrist_camera
+  north_head: north_head_camera
+  north_fl_wrist: north_fl_wrist_camera
+  north_fr_wrist: north_fr_wrist_camera
+robot_data_cameras: {}
+data_type:
+  rgb: true
+  third_view: true
+  depth: false
+  pointcloud: false
+  observer: false
+  endpose: true
+  qpos: true
+  joint_state: true
+  mesh_segmentation: false
+  actor_segmentation: false
+pcd_down_sample_num: 1024
+pcd_crop: true
+
+save_path: ./data
+clear_cache_freq: 1
+collect_data: true
+eval_video_log: false

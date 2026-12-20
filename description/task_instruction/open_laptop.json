@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Wait for the other robot to turn on the switch, then open the laptop lid.",
+    "Wait until the other robot turns on the switch, then lift the laptop lid open.",
+    "After the other robot turns on the switch, open the lid of the laptop.",
+    "Once the other robot has turned on the switch, open the laptop lid.",
+    "Let the other robot turn on the switch first, then open the laptop lid.",
+    "Wait for the other robot to turn on the switch before opening the laptop lid.",
+    "First wait for the other robot to turn on the switch, then raise the laptop lid to open it.",
+    "Open the laptop lid after the other robot has turned on the switch.",
+    "Wait until the switch has been turned on by the other robot, then open the laptop lid.",
+    "Wait for the other robot to turn the switch on, then lift open the laptop lid."
+  ],
+  "unseen": [
+    "Wait until the other robot turns on the switch before you begin, then open the laptop lid.",
+    "When the other robot has finished turning on the switch, open the lid of the laptop.",
+    "Allow the other robot to turn on the switch before you lift the laptop lid open.",
+    "Only after the other robot turns on the switch should you open the laptop lid.",
+    "The other robot should turn on the switch first; afterward, open the laptop lid.",
+    "Hold off on opening the laptop lid until the other robot has turned on the switch, then open it.",
+    "Keep waiting until the other robot turns on the switch, then raise the lid to open the laptop.",
+    "With the switch already turned on by the other robot, lift open the laptop lid.",
+    "Begin opening the laptop lid once the other robot has turned on the switch.",
+    "Wait for the other robot to finish turning on the switch before raising the laptop lid to open it."
+  ]
+}

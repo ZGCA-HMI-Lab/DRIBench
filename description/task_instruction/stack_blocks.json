@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Place one blue block on the cyan square on the table, then stack the other blue block on top of it.",
+    "Put one blue block on the cyan square on the table and place the other blue block on top of the first.",
+    "Set one blue block on the table's cyan square, then stack the second blue block on it.",
+    "Move one blue block onto the cyan square on the table, then put the other blue block on top of it.",
+    "Place a blue block on the cyan square on the table and stack the remaining blue block on top.",
+    "First put one blue block on the cyan square on the table, then place the second blue block on top of that block.",
+    "Set a blue block down on the cyan square on the table, then put the other blue block on top of it.",
+    "Position one blue block on the cyan square on the table and stack the other blue block above it.",
+    "Put a blue block onto the table's cyan square, then stack the remaining blue block on it.",
+    "Place the first blue block on the cyan square on the table, followed by the second blue block on top of the first."
+  ],
+  "unseen": [
+    "Build a stack of two blue blocks by placing one on the cyan square on the table and the other on top of it.",
+    "Use the cyan square on the table as the base location: put one blue block there, then stack the other blue block on it.",
+    "Start with a blue block on the table's cyan square, then add the other blue block directly on top of it.",
+    "Make a two-block blue stack on the cyan square on the table, placing the bottom block before the top one.",
+    "Transfer one blue block to the cyan square on the table, then place the remaining blue block on that block.",
+    "Arrange the two blue blocks in a stack, first placing one on the cyan square on the table and then putting the other on top.",
+    "Begin by setting one blue block on the cyan square on the table, and finish by stacking the second blue block on it.",
+    "Stack the two blue blocks on the table's cyan square, with one block resting on the square and the other resting on that block.",
+    "On the cyan square on the table, place a blue block as the bottom of a stack, then put the other blue block on top.",
+    "Create a tower of two blue blocks on the cyan square on the table by setting down one block and stacking the other on it."
+  ]
+}

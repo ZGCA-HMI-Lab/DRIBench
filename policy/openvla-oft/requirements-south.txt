@@ -1,0 +1,11 @@
+# Minimal LeRobot v2.1 data dependencies; draccus stays at OFT's 0.8.0 pin.
+numpy==1.26.4
+datasets==3.6.0
+pyarrow==19.0.1
+huggingface-hub==0.36.0
+av==17.1.0
+jsonlines==4.0.0
+opencv-python-headless==4.11.0.86
+# Newer TF Metadata ships protobuf 6 gencode incompatible with TensorFlow 2.15.
+tensorflow-metadata==1.15.0
+protobuf==3.20.3

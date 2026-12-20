@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Wait for the other robot to place the fan on the pad, then turn on the switch.",
+    "Wait until the other robot puts the fan on the pad, then turn the switch on.",
+    "After the other robot places the fan on the pad, turn on the switch.",
+    "Once the other robot has set the fan on the pad, turn on the switch.",
+    "Let the other robot place the fan on the pad first, then turn on the switch.",
+    "Wait for the other robot to put the fan on the pad before turning on the switch.",
+    "First wait for the other robot to set the fan on the pad, then turn the switch on.",
+    "Turn on the switch after the other robot has placed the fan on the pad.",
+    "Wait until the fan has been placed on the pad by the other robot, then turn on the switch.",
+    "Wait for the other robot to finish placing the fan on the pad, then turn the switch on."
+  ],
+  "unseen": [
+    "Hold off on turning on the switch until the other robot places the fan on the pad, then turn it on.",
+    "When the other robot has finished putting the fan on the pad, turn on the switch.",
+    "Allow the other robot to place the fan on the pad before you turn on the switch.",
+    "Only after the other robot sets the fan on the pad should you turn on the switch.",
+    "The other robot should put the fan on the pad first; afterward, turn on the switch.",
+    "Keep waiting until the other robot has placed the fan on the pad, then turn the switch on.",
+    "With the fan already placed on the pad by the other robot, turn on the switch.",
+    "Begin turning on the switch once the other robot has set the fan on the pad.",
+    "Wait for the other robot to complete the fan placement on the pad before turning on the switch.",
+    "Let the other robot finish setting the fan down on the pad, and then turn on the switch."
+  ]
+}

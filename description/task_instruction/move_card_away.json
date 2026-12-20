@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Wait for the other robot to press the stapler, then move the playing card away from the center of the table.",
+    "Wait until the other robot presses the stapler, then move the playing card away from the middle of the table.",
+    "After the other robot presses the stapler, move the playing card away from the center of the table.",
+    "Once the other robot has pressed the stapler, move the playing card farther from the table's center.",
+    "Let the other robot press the stapler first, then move the playing card away from the center of the table.",
+    "Wait for the other robot to push down on the stapler before moving the playing card away from the table's center.",
+    "First wait for the other robot to press the stapler, then shift the playing card away from the middle of the table.",
+    "Move the playing card away from the center of the table after the other robot has pressed the stapler.",
+    "Wait until the stapler has been pressed by the other robot, then move the playing card away from the table's center.",
+    "Wait for the other robot to press down on the stapler, then move the playing card farther from the center of the table."
+  ],
+  "unseen": [
+    "Do not move the playing card until the other robot presses the stapler; afterward, move it away from the center of the table.",
+    "When the other robot has finished pressing the stapler, shift the playing card away from the middle of the table.",
+    "Allow the other robot to press the stapler before you move the playing card away from the table's center.",
+    "Only after the other robot presses the stapler should you move the playing card farther from the center of the table.",
+    "The other robot should press the stapler first; afterward, move the playing card away from the middle of the table.",
+    "Hold off on moving the playing card until the other robot presses the stapler, then shift it away from the table's center.",
+    "Keep waiting until the other robot has pressed the stapler, then move the playing card farther from the middle of the table.",
+    "With the stapler already pressed by the other robot, move the playing card away from the center of the table.",
+    "Begin moving the playing card away from the table's center once the other robot has pressed the stapler.",
+    "Wait for the other robot to complete its stapler press, then reposition the playing card farther from the center of the table."
+  ]
+}

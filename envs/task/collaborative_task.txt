@@ -1,0 +1,10 @@
+pass_mouse
+pass_blocks
+stack_mouse_block
+put_mouse_basket
+hit_block_hammer
+handover_bottle
+scan_box
+stamp_box
+hanging_mug
+reorient_bottle

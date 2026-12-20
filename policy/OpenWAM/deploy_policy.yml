@@ -1,0 +1,36 @@
+policy_name: OpenWAM
+task_name: null
+task_config: demo_easy
+ckpt_setting: openwam_south_joint
+seed: 0
+instruction_type: unseen
+test_num: 1
+# A run directory selects its latest complete weights once for all GPU workers.
+# Legacy 14D baseline. For the new 80D run pass --set checkpoint_path=/path/to/new/run.
+checkpoint_path: policy/OpenWAM/outputs/south_joint
+device: cuda:0
+num_inference_steps: 10
+replan_steps: 8
+inference_seed: 42
+compile_enabled: false
+rpc_timeout: 300
+eval_video_log: true
+eval_defer_render: true
+eval_cache_contacts: true
+eval_observation_cameras: [south_head_camera, south_fl_wrist_camera, south_fr_wrist_camera]
+policy_action_steps: 15
+north_control_mode: fixed
+eval_runtime:
+  model_env: openwam
+  python_paths:
+    - policy/OpenWAM
+  config_resolver: policy/OpenWAM/eval_config.py
+  pin_config_keys: [checkpoint_path]
+  unset_env: [ACCELERATE_USE_DEEPSPEED]
+  env:
+    PYTHONNOUSERSITE: '1'
+    DIFFSYNTH_SKIP_DOWNLOAD: 'true'
+    HF_HUB_OFFLINE: '1'
+    HF_DATASETS_OFFLINE: '1'
+    TOKENIZERS_PARALLELISM: 'false'
+    WANDB_MODE: disabled

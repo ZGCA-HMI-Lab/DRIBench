@@ -1,0 +1,103 @@
+model:
+  video_backbone:
+    encoder:
+      name: wan22_vae
+      model_path: /path/to/Wan2.2-TI2V-5B
+    name: wan22_ti2v_5b
+    model_path: ${oc.env:OPENWAM_VIDEO_MODEL}
+    from_scratch: false
+    shift_video: 5.0
+  action_backbone:
+    dim: 1024
+    ffn_dim: 4096
+    shift_action: 5.0
+  freeze:
+  - video_backbone.text_encoder
+  - video_backbone.reason1
+  - video_backbone.vae
+  - video_backbone.image_encoder
+  - video_backbone.video_encoder
+  architecture:
+    framework: dual_system
+    variant: joint_self_attn
+    action_dim: 14
+    use_proprioception: true
+    state_dim: 14
+    bridge_layers: null
+    bridge_interval: 1
+    mot_checkpoint_mixed_attn: false
+    attention_mask_mode: mutual
+    video_attention_mask_mode: first_frame_causal
+    detach_bridge: false
+    idm_video_cond_noise_prob: 0.5
+dataloader:
+  type: robotwin_south
+  dataset_dir: ${oc.env:OPENWAM_DATASET}
+  normalization_stats_path: ${oc.env:OPENWAM_STATS}
+  action_mode: joint
+  unify_action: false
+  normalize_mode: min-max
+  num_frames: 33
+  video_stride: 4
+  decoder_threads: 1
+  window_stride: 1
+  val_fraction: 0.1
+  height: 384
+  width: 320
+  multiview: true
+  camera_layout:
+  - observation.images.cam_high
+  - observation.images.cam_left_wrist
+  - observation.images.cam_right_wrist
+  target_camera: observation.images.cam_high
+  text_embedding_cache_dir: ${oc.env:OPENWAM_TEXT_CACHE}
+  seed: 42
+training:
+  debug: false
+  learning_rate: 1.0e-05
+  adam_betas:
+  - 0.9
+  - 0.95
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  num_epochs: 5
+  max_steps: null
+  batch_size: 8
+  gradient_accumulation_steps: 4
+  lr_scheduler: cosine
+  warmup_ratio: 0.05
+  lr_min_ratio: 0.01
+  action_lr: 1.0e-05
+  video_lr: null
+  mixed_precision: bf16
+  zero_stage: 1
+  use_gradient_checkpointing: false
+  use_gradient_checkpointing_offload: false
+  initialize_model_on_cpu: false
+  offload_optimizer_device: none
+  lambda_video: 1.0
+  lambda_action: 1.0
+  max_timestep_boundary: 1.0
+  min_timestep_boundary: 0.0
+  output_path: outputs/south_wan_14d_2gpu_fast
+  save_steps: 2000
+  save_full_states_for_resume: true
+  keep_last_k_ckpts: 1
+  finetune_ckpt_path: null
+  resume_ckpt_path: null
+  dataset_num_workers: 16
+  deepspeed_config_file: configs/deepspeed/zero1_fastwam.json
+  step_scheduler_with_optimizer: false
+  use_wrapped_forward: true
+  compile_vae: true
+  deterministic_kernels: false
+  log_every: 10
+  profile_steps: 12
+project:
+  name: openwam_wan_south
+  output_dir: outputs/${now:%Y-%m-%d_%H-%M-%S}
+  seed: 42
+  wandb:
+    project: openwam
+    run_name: null
+    entity: null

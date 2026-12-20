@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Wait for the other robot to open the laptop lid, then press down on the top of the stapler.",
+    "Wait until the other robot opens the laptop lid, then push down on the top of the stapler.",
+    "After the other robot opens the laptop lid, press the top of the stapler down.",
+    "Once the other robot has opened the laptop lid, press down on the stapler's top.",
+    "Let the other robot open the laptop lid first, then push the top of the stapler down.",
+    "Wait for the other robot to lift open the laptop lid before pressing down on the top of the stapler.",
+    "First wait for the other robot to open the laptop lid, then press down on the stapler from the top.",
+    "Push down on the top of the stapler after the other robot has opened the laptop lid.",
+    "Wait until the laptop lid has been opened by the other robot, then press the stapler's top down.",
+    "Wait for the other robot to open the lid of the laptop, then push down on the stapler's top."
+  ],
+  "unseen": [
+    "Hold off on pressing the stapler until the other robot opens the laptop lid, then press down on its top.",
+    "When the other robot has finished opening the laptop lid, push the top of the stapler downward.",
+    "Allow the other robot to open the laptop lid before you press down on the top of the stapler.",
+    "Only after the other robot opens the laptop lid should you push down on the stapler's top.",
+    "The other robot should open the laptop lid first; afterward, press the top of the stapler down.",
+    "Wait for the other robot to finish opening the laptop lid, then apply downward pressure to the top of the stapler.",
+    "Keep waiting until the other robot has opened the laptop lid, then push downward on the stapler's top.",
+    "With the laptop lid already opened by the other robot, press down on the top of the stapler.",
+    "Begin pressing down on the top of the stapler once the other robot has opened the laptop lid.",
+    "Wait until the other robot completes opening the laptop lid, then push the stapler's top down."
+  ]
+}

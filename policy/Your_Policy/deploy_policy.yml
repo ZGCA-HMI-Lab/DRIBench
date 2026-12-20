@@ -1,0 +1,9 @@
+# Basic experiment configuration (keep unchanged)
+policy_name: Your_Policy
+task_name: null
+task_config: demo_easy
+ckpt_setting: null
+seed: 0
+instruction_type: unseen
+
+# Add Parameters You Need

@@ -1,0 +1,26 @@
+{
+  "seen": [
+    "Lift the pot off the table.",
+    "Pick up the pot from the table.",
+    "Raise the pot off the table.",
+    "Lift the pot up from the table.",
+    "Pick the pot up off the table.",
+    "Lift the pot from the table surface.",
+    "Raise the pot above the table.",
+    "Pick up the pot resting on the table.",
+    "Lift the pot clear of the table.",
+    "Raise the pot from the tabletop."
+  ],
+  "unseen": [
+    "Bring the pot up off the table.",
+    "Get the pot off the table by lifting it.",
+    "Take the pot off the table by picking it up.",
+    "Move the pot upward until it is clear of the table.",
+    "Lift the pot so it no longer rests on the table.",
+    "Pick up the pot so it is above the table surface.",
+    "Raise the pot until it is off the table.",
+    "Take the pot up from the tabletop.",
+    "Lift the pot away from the table surface.",
+    "Move the pot off the tabletop by lifting it."
+  ]
+}

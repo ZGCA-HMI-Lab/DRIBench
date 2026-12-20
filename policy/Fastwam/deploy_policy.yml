@@ -1,0 +1,48 @@
+policy_name: Fastwam
+task_name: null
+task_config: demo_easy
+ckpt_setting: south
+checkpoint_path: policy/Fastwam/runs/south/checkpoints/weights/model.pt
+seed: 0
+instruction_type: unseen
+test_num: 1
+sim_cfg_name: sim_robotwin.yaml
+sim_task: robotwin_south
+dataset_stats_path: policy/Fastwam/runs/south/dataset_stats.json
+mixed_precision: bf16
+device: cuda
+action_horizon: 32
+replan_steps: 8
+num_inference_steps: 10
+sigma_shift: null
+text_cfg_scale: 1.0
+negative_prompt: ""
+rand_device: cpu
+tiled: false
+timing_enabled: true
+progress_every: 100
+execute_chunk: true
+eval_video_log: true
+eval_defer_render: true
+eval_cache_contacts: true
+eval_observation_cameras: [south_head_camera, south_fl_wrist_camera, south_fr_wrist_camera]
+rpc_timeout: 300
+policy_action_steps: 15
+north_control_mode: fixed
+eval_runtime:
+  model_env: fastwam
+  python_paths:
+    - policy/Fastwam/src
+    - policy/Fastwam
+  unset_env: [ACCELERATE_USE_DEEPSPEED]
+  env:
+    FASTWAM_MODEL_ROOT: policy/Fastwam/pretrained_model
+    DIFFSYNTH_MODEL_BASE_PATH: policy/Fastwam/pretrained_model
+    FASTWAM_DATASET: data_lerobot/dribench_south_all
+    FASTWAM_TEXT_CACHE: policy/Fastwam/assets/south_text_cache
+    FASTWAM_ACTION_DIT: policy/Fastwam/pretrained_model/ActionDIT/ActionDiT_linear_interp_Wan22_alphascale_1024hdim.pt
+    TORCH_EXTENSIONS_DIR: policy/Fastwam/assets/torch_extensions
+    DIFFSYNTH_SKIP_DOWNLOAD: 'true'
+    HF_HUB_OFFLINE: '1'
+    HF_DATASETS_OFFLINE: '1'
+    TOKENIZERS_PARALLELISM: 'false'

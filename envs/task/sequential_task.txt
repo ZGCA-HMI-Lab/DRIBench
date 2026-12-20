@@ -1,0 +1,10 @@
+put_bread_skillet
+handover_block
+move_card_away
+beat_block_hammer
+table_setting
+open_laptop
+put_phone
+press_stapler
+scan_object
+turn_switch
