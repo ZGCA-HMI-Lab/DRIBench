@@ -4,6 +4,8 @@
 
 [📄 **Paper**](https://zgca-hmi-lab.github.io/DRIBench/assets/main.pdf) &nbsp; · &nbsp; [💻 **Code**](https://github.com/ZGCA-HMI-Lab/DRIBench) &nbsp; · &nbsp; [🤗 **Hugging Face**](https://huggingface.co/datasets/CapyPig/DRIData)
 
+[![Figure 1. Two dual-arm robots share a table across independent, sequential and collaborative tasks.](.github/figures/Teaser.png)](.github/figures/Teaser.png)
+
 </div>
 
 ## Overview
@@ -24,24 +26,15 @@ To train on demonstrations, start with [DRIData](#dataset-and-data-collection). 
 | [Sequential](envs/task/sequential_task.txt) | Wait for a partner action before starting its part. | After the bell rings, transfer a block between hands and place it on a plate. |
 | [Collaborative](envs/task/collaborative_task.txt) | Coordinate with the other robot around a shared object. | Take a bottle directly from the other robot and stand it upright on a pad. |
 
-### Task suite
+[![Figure 3. Lift Pot, Table Setting and Hanging Mug shown in seven frames each.](.github/figures/Representative_task.png)](.github/figures/Representative_task.png)
 
-Each task ID links to its implementation. Use the same ID on the command line. The [instruction files](description/task_instruction/) contain seen and unseen language variants.
-
-| Independent · 10 | Sequential · 10 | Collaborative · 10 |
-| --- | --- | --- |
-| [`click_alarmclock`](envs/task/click_alarmclock.py) | [`put_bread_skillet`](envs/task/put_bread_skillet.py) | [`pass_mouse`](envs/task/pass_mouse.py) |
-| [`stamp_seal`](envs/task/stamp_seal.py) | [`handover_block`](envs/task/handover_block.py) | [`pass_blocks`](envs/task/pass_blocks.py) |
-| [`pick_bottle`](envs/task/pick_bottle.py) | [`move_card_away`](envs/task/move_card_away.py) | [`stack_mouse_block`](envs/task/stack_mouse_block.py) |
-| [`stack_blocks`](envs/task/stack_blocks.py) | [`beat_block_hammer`](envs/task/beat_block_hammer.py) | [`put_mouse_basket`](envs/task/put_mouse_basket.py) |
-| [`rotate_qrcode`](envs/task/rotate_qrcode.py) | [`table_setting`](envs/task/table_setting.py) | [`hit_block_hammer`](envs/task/hit_block_hammer.py) |
-| [`click_bell`](envs/task/click_bell.py) | [`open_laptop`](envs/task/open_laptop.py) | [`handover_bottle`](envs/task/handover_bottle.py) |
-| [`place_mouse_pad`](envs/task/place_mouse_pad.py) | [`put_phone`](envs/task/put_phone.py) | [`scan_box`](envs/task/scan_box.py) |
-| [`place_empty_cup`](envs/task/place_empty_cup.py) | [`press_stapler`](envs/task/press_stapler.py) | [`stamp_box`](envs/task/stamp_box.py) |
-| [`lift_pot`](envs/task/lift_pot.py) | [`scan_object`](envs/task/scan_object.py) | [`hanging_mug`](envs/task/hanging_mug.py) |
-| [`shake_bottle`](envs/task/shake_bottle.py) | [`turn_switch`](envs/task/turn_switch.py) | [`reorient_bottle`](envs/task/reorient_bottle.py) |
+*Read each row from left to right. In Lift Pot the robots work independently. In Table Setting the policy waits for its partner. In Hanging Mug they coordinate around the same object.*
 
 ### Difficulty settings
+
+[![Figure 4. All 30 tasks in Easy and Hard scenes, grouped by interaction category.](.github/figures/All_task.png)](.github/figures/All_task.png)
+
+Each column within a category shows the same task on **Easy** (top) and **Hard** (bottom). [Open the full-resolution image](.github/figures/All_task.png) · [Task IDs](envs/task/task_list.txt) · [Language instructions](description/task_instruction/)
 
 | Setting | Background | Lighting | Camera poses and table height |
 | --- | --- | --- | --- |
@@ -215,6 +208,10 @@ This integration includes the [local model service](policy/FastRUA/local_model.p
 
 ### Protocol
 
+[![Figure 2. Camera placement, expert construction and the two-robot evaluation loop.](.github/figures/Environment_evaluation_framework.png)](.github/figures/Environment_evaluation_framework.png)
+
+*From left to right, the panels show the camera setup, how experts are built and validated, and how the scheduler coordinates both robots during evaluation. The 80% threshold applies to expert validation.*
+
 1. **Select a scene.** The evaluator screens candidate seeds with the expert. It skips initially solved scenes and unsuccessful expert attempts, then resets the scene with the accepted seed for the policy.
 2. **Control the south robot.** The north robot normally replays the expert trajectory. In `scan_box`, `stamp_box` and `hanging_mug`, it responds to the south robot's presentation of the object. See [north controllers](script/eval_policy.py).
 3. **Score the episode.** Each task defines its success condition and has a [step budget](task_config/_eval_step_limit.yml). A policy error after seed acceptance counts against success. Report errors and incomplete runs alongside the score.
@@ -250,6 +247,10 @@ Copy [Your_Policy](policy/Your_Policy/) to `policy/MyPolicy/`. Set `policy_name:
 
 ## Main Results
 
+[![Figure 5. Success and failure sequences for Click Bell, Put Phone and Scan Box.](.github/figures/Failure_cases.png)](.github/figures/Failure_cases.png)
+
+*Each panel compares one successful rollout with two failures. Red boxes highlight where the executions diverge. The policies shown were trained on 1,500 Easy demonstrations.*
+
 The evaluator reports **success rate = successful episodes / recorded policy episodes**. Compare methods separately on Easy and Hard using the same episode budget, instruction split and seed policy. For a category score, sum successes across its ten tasks and divide by their total recorded episodes.
 
 | Output under `eval_result/` | Contents |
@@ -258,7 +259,7 @@ The evaluator reports **success rate = successful episodes / recorded policy epi
 | `summary.csv` | Per-task counts and rates for each setting |
 | `episodes.csv` | Seeds, outcomes, failure reasons and interaction metrics |
 
-The reports also track interference on independent tasks, early and late starts on sequential tasks, and interaction failures on collaborative tasks. Check measurement coverage when interpreting these metrics. This release does not include a finalized comparison table.
+The reports also track interference on independent tasks, early and late starts on sequential tasks, and interaction failures on collaborative tasks. Check measurement coverage when interpreting these metrics. See [Tables 3 and 4 in the paper](https://zgca-hmi-lab.github.io/DRIBench/assets/main.pdf) for Easy2Hard success rates and behavioral diagnostics.
 
 <details>
 <summary>Compute category scores from a complete two-setting run</summary>
