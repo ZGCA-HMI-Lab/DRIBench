@@ -34,15 +34,6 @@ To train on demonstrations, start with [DRIData](#dataset-and-data-collection). 
 
 [![Figure 4. All 30 tasks in Easy and Hard scenes, grouped by interaction category.](.github/figures/All_task.png)](.github/figures/All_task.png)
 
-Each column within a category shows the same task on **Easy** (top) and **Hard** (bottom). [Open the full-resolution image](.github/figures/All_task.png) · [Task IDs](envs/task/task_list.txt) · [Language instructions](description/task_instruction/)
-
-| Setting | Background | Lighting | Camera poses and table height |
-| --- | --- | --- | --- |
-| [`demo_easy`](task_config/demo_easy.yml) | Fixed | Fixed | Fixed |
-| [`demo_hard`](task_config/demo_hard.yml) | Randomized | Randomized | Fixed |
-
-Both settings use the same collision geometry. Randomizing appearance consumes extra random draws, so the same seed can produce different initial object poses across settings.
-
 ### Observation and action space
 
 The default south-side dataset uses three RGB streams and a natural-language instruction. Image dimensions below are width × height.
